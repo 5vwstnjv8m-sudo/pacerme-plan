@@ -1,0 +1,954 @@
+{
+ "version": 2,
+ "updated": "2026-11-26 20:49",
+ "sessions": [
+  {
+   "date": "2026-11-25",
+   "week": 1,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 3 min de traction",
+   "detail": "4 × 3 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-11-27",
+   "week": 1,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 3 min de traction",
+   "detail": "4 × 3 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)",
+   "note": "25/11 : reprise, 3 × 3 min seulement, récupérations longues"
+  },
+  {
+   "date": "2026-11-29",
+   "week": 1,
+   "kind": "ef",
+   "title": "Footing de reprise 25 min, FC sous 140",
+   "detail": "25 min sur le plat, au cardio : FC entre 120 et 140 bpm (zone 2), même si l'allure tombe vers 6:15-6:30/km. Si la FC dépasse 140, marche 1 min. Arrêt si gêne au niveau de la plaque.",
+   "note": "25/11 : feu vert du chirurgien ; trot du 25/11 à 146 bpm de moyenne, donc footing piloté au cardio"
+  },
+  {
+   "date": "2026-11-30",
+   "week": 2,
+   "kind": "piste",
+   "title": "8 × 200 m à 90 % VMA",
+   "detail": "Éch. 20 min → 8 × 200 m à 14,9 km/h (48 s), récup 200 m trot → RAC 10 min",
+   "note": "20/11 : reprend la piste de S1, la semaine 1 n'a pas été courue"
+  },
+  {
+   "date": "2026-12-02",
+   "week": 2,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 4 min de traction",
+   "detail": "4 × 4 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-03",
+   "week": 2,
+   "kind": "seuil",
+   "title": "15 min à 80 % VMA",
+   "detail": "Éch. 20 min → 15 min continu à 13,2 km/h (4:33/km) → RAC 10 min",
+   "note": "20/11 : reprend le seuil de S1"
+  },
+  {
+   "date": "2026-12-04",
+   "week": 2,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 4 min de traction",
+   "detail": "4 × 4 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-06",
+   "week": 2,
+   "kind": "course_b",
+   "title": "La Montendraise, cani-cross 7 km",
+   "detail": "Une semaine après la reprise : Éch. 15 min → 7 km en contrôle entre 4:40 et 5:00/km, sans finir à fond → RAC 10 min. À courir en sortie tranquille, ou à remplacer par une EF de 40 min, si gêne au niveau de la plaque."
+  },
+  {
+   "date": "2026-12-07",
+   "week": 3,
+   "kind": "ef",
+   "title": "EF 30 min de récupération",
+   "detail": "Lendemain de course : 30 min à 65 % VMA (10,7 km/h, 5:36/km), sans lignes droites. Les 6 × 400 m sont retirés, premier travail VMA en S4."
+  },
+  {
+   "date": "2026-12-09",
+   "week": 3,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 5 min de traction",
+   "detail": "4 × 5 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-10",
+   "week": 3,
+   "kind": "seuil",
+   "title": "2 × 12 min à 85 % VMA",
+   "detail": "Éch. 20 min → 2 × 12 min à 14,0 km/h (4:17/km), récup 2:00 trot → RAC 10 min"
+  },
+  {
+   "date": "2026-12-11",
+   "week": 3,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 5 min de traction",
+   "detail": "4 × 5 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-13",
+   "week": 3,
+   "kind": "ef",
+   "title": "EF 40 min + 4 × 80 m",
+   "detail": "10 min à 9,9 km/h puis 30 min à 10,7-11,5 km/h, puis 4 × 80 m"
+  },
+  {
+   "date": "2026-12-14",
+   "week": 4,
+   "kind": "piste",
+   "title": "2 × 8 × 30 s à 100-105 % VMA",
+   "detail": "Éch. 20 min → 2 séries de 8 × (30 s vite / 30 s trot), 3:00 entre les séries → RAC 10 min"
+  },
+  {
+   "date": "2026-12-16",
+   "week": 4,
+   "kind": "traction",
+   "title": "Cani-cross : 3 × 4 min de traction",
+   "detail": "3 × 4 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-17",
+   "week": 4,
+   "kind": "seuil",
+   "title": "2 × 8 min à 85 % VMA",
+   "detail": "Éch. 20 min → 2 × 8 min à 14,0 km/h (4:17/km), récup 2:00 trot → RAC 10 min"
+  },
+  {
+   "date": "2026-12-18",
+   "week": 4,
+   "kind": "traction",
+   "title": "Cani-cross : 3 × 4 min de traction",
+   "detail": "3 × 4 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-20",
+   "week": 4,
+   "kind": "ef",
+   "title": "EF 40 min",
+   "detail": "10 min à 9,9 km/h puis 30 min à 10,7 km/h"
+  },
+  {
+   "date": "2026-12-21",
+   "week": 5,
+   "kind": "piste",
+   "title": "5 × 800 m à 92-95 % VMA",
+   "detail": "Éch. 20 min → 5 × 800 m en 3:10 à 3:04, récup 2:00 trot → RAC 10 min"
+  },
+  {
+   "date": "2026-12-23",
+   "week": 5,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 5 min 30 de traction",
+   "detail": "4 × 5 min 30 de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-24",
+   "week": 5,
+   "kind": "seuil",
+   "title": "25 min à 85 % VMA",
+   "detail": "Éch. 20 min → 25 min continu à 14,0 km/h (4:17/km) → RAC 10 min"
+  },
+  {
+   "date": "2026-12-25",
+   "week": 5,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 5 min 30 de traction",
+   "detail": "4 × 5 min 30 de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-27",
+   "week": 5,
+   "kind": "ef",
+   "title": "EF 60 min + 4 × 80 m",
+   "detail": "10 min à 9,9 km/h puis 50 min à 10,7-11,0 km/h, puis 4 × 80 m ; allongement prévu pour préparer Oléron"
+  },
+  {
+   "date": "2026-12-28",
+   "week": 6,
+   "kind": "piste",
+   "title": "6 × (2 min à 91 % + 1 min à 75 %)",
+   "detail": "Éch. 20 min → 6 × (2 min à 15,0 km/h + 1 min à 12,4 km/h) enchaînés → RAC 10 min"
+  },
+  {
+   "date": "2026-12-30",
+   "week": 6,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 7 min de traction",
+   "detail": "4 × 7 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2026-12-31",
+   "week": 6,
+   "kind": "seuil",
+   "title": "2 × 8 min à 86 % VMA",
+   "detail": "Éch. 20 min → 2 × 8 min à 14,2 km/h (4:14/km), récup 2:00 trot → RAC 10 min"
+  },
+  {
+   "date": "2027-01-01",
+   "week": 6,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 7 min de traction",
+   "detail": "4 × 7 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2027-01-02",
+   "week": 6,
+   "kind": "ef",
+   "title": "EF 60 min sous-bois + 4 × 80 m",
+   "detail": "10 min à 9,9 km/h puis 50 min à 10,7 km/h sur chemins, puis 4 × 80 m ; base pour Oléron (traction 4 × 7 min la veille)"
+  },
+  {
+   "date": "2027-01-04",
+   "week": 7,
+   "kind": "piste",
+   "title": "2 × 10 min à 86-89 % VMA",
+   "detail": "Éch. 20 min → 2 × 10 min à 14,1-14,7 km/h (4:15 à 4:05/km), récup 3:00 trot → RAC 10 min"
+  },
+  {
+   "date": "2027-01-06",
+   "week": 7,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 5 min 30 de traction",
+   "detail": "4 × 5 min 30 de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2027-01-07",
+   "week": 7,
+   "kind": "seuil",
+   "title": "25 min à 86 % VMA",
+   "detail": "Éch. 20 min → 25 min continu à 14,2 km/h (4:14/km) → RAC 10 min"
+  },
+  {
+   "date": "2027-01-08",
+   "week": 7,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 5 min 30 de traction",
+   "detail": "4 × 5 min 30 de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2027-01-09",
+   "week": 7,
+   "kind": "ef",
+   "title": "EF 75 min",
+   "detail": "10 min à 9,9 km/h puis 65 min à 10,5-10,7 km/h, sans forcer ; plus longue sortie avant le régional"
+  },
+  {
+   "date": "2027-01-11",
+   "week": 8,
+   "kind": "piste",
+   "title": "3 × 1000 m à 91 % VMA",
+   "detail": "Éch. 20 min → 3 × 1000 m à 15,0 km/h (4:00), récup 2:00 trot, puis 4 × 100 m → RAC 10 min"
+  },
+  {
+   "date": "2027-01-13",
+   "week": 8,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 7 min de traction",
+   "detail": "4 × 7 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2027-01-14",
+   "week": 8,
+   "kind": "seuil",
+   "title": "15 min à 88 % VMA",
+   "detail": "Éch. 20 min → 15 min continu à 14,5 km/h (4:08/km) → RAC 10 min"
+  },
+  {
+   "date": "2027-01-15",
+   "week": 8,
+   "kind": "traction",
+   "title": "Cani-cross : 4 × 7 min de traction",
+   "detail": "4 × 7 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+  },
+  {
+   "date": "2027-01-16",
+   "week": 8,
+   "kind": "ef",
+   "title": "EF 45 min + 4 × 80 m",
+   "detail": "10 min à 9,9 km/h puis 35 min à 10,7-11,5 km/h, puis 4 × 80 m ; volume réduit, affûtage du régional"
+  },
+  {
+   "date": "2027-01-24",
+   "week": 9,
+   "kind": "course",
+   "title": "Régional de cani-cross",
+   "detail": "Objectif 4:00 à 4:30/km, environ 31 à 35 min"
+  }
+ ],
+ "races": [
+  {
+   "id": "montendraise",
+   "name": "La Montendraise",
+   "date": "2026-12-06",
+   "discipline": "Cani-cross",
+   "distance_km": 7,
+   "terrain": "Course de préparation au régional",
+   "place": "Montendre (17)",
+   "priority": "B",
+   "goal_fast_sec": 280,
+   "goal_slow_sec": 300,
+   "splits": [
+    {
+     "to_km": 1,
+     "offset": 5,
+     "consigne": "Répétition du départ du régional : laisse le chien partir, garde ton effort contrôlé."
+    },
+    {
+     "to_km": 2,
+     "offset": 0,
+     "consigne": "Allure contrôlée : tu reprends depuis une semaine seulement."
+    },
+    {
+     "to_km": 3,
+     "offset": 0,
+     "consigne": "Teste tes trajectoires et tes relances avec le chien."
+    },
+    {
+     "to_km": 4,
+     "offset": 0,
+     "consigne": "Note tes sensations : souffle, jambes, zone opérée."
+    },
+    {
+     "to_km": 5,
+     "offset": 0,
+     "consigne": "Reste sur ta cible même si le chien veut accélérer."
+    },
+    {
+     "to_km": 6,
+     "offset": 0,
+     "consigne": "Toujours contrôlé."
+    },
+    {
+     "to_km": 7,
+     "offset": 0,
+     "consigne": "Garde l'allure jusqu'au bout, pas de final à fond cette fois."
+    }
+   ],
+   "warmup": [
+    "15 min de footing progressif jusqu'à 75 % VMA.",
+    "3 lignes droites de 80 m.",
+    "Même rituel qu'au régional : c'est le but de cette course.",
+    "Le chien s'échauffe aussi : 5 à 10 min de marche et de trot."
+   ],
+   "fuel": [
+    {
+     "when": "3 h avant",
+     "what": "Repas de course habituel, peu de fibres et de graisses.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "2 h avant",
+     "what": "Eau, par petites gorgées.",
+     "per_kg": 6,
+     "unit": "ml"
+    },
+    {
+     "when": "Pendant",
+     "what": "Rien : la course dure environ 33 min.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "Dans les 30 min après",
+     "what": "Glucides et protéines : 2 bananes et un skyr, par exemple.",
+     "per_kg": 1,
+     "unit": "g de glucides, avec 20 g de protéines"
+    }
+   ],
+   "dog": [
+    "Repas principal du chien la veille au soir.",
+    "De l'eau avant et après l'arrivée, par petites quantités.",
+    "Profites-en pour valider le matériel du régional."
+   ],
+   "week": [
+    "Feu vert du chirurgien le 24/11 : course maintenue, en contrôle.",
+    "Reprise une semaine avant : 8 × 200 m le 30/11, seuil de 15 min le 03/12, samedi 05/12 au repos.",
+    "Lundi 07/12 : EF de 30 min à la place de la piste.",
+    "Course B en contrôle : pas d'affûtage, elle remplace l'EF du dimanche. Sortie tranquille si gêne au niveau de la plaque."
+   ],
+   "lat": 45.283,
+   "lon": -0.408
+  },
+  {
+   "id": "regional",
+   "name": "Régional de cani-cross",
+   "date": "2027-01-24",
+   "discipline": "Cani-cross",
+   "distance_km": 7.73,
+   "terrain": "Boucle sinueuse en sous-bois, relances en sortie de virage (parcours de référence de Ligugé)",
+   "goal_fast_sec": 240,
+   "goal_slow_sec": 270,
+   "splits": [
+    {
+     "to_km": 1,
+     "offset": 5,
+     "consigne": "Le chien part très vite : laisse-le tirer, mais garde ton propre effort contrôlé. Personne ne gagne la course dans les 500 premiers mètres."
+    },
+    {
+     "to_km": 2,
+     "offset": 0,
+     "consigne": "Allure cible. Cale ta respiration et prends tes trajectoires au plus court."
+    },
+    {
+     "to_km": 3,
+     "offset": 0,
+     "consigne": "Relances courtes en sortie de virage, sans sprinter. Le chien relance pour toi."
+    },
+    {
+     "to_km": 4,
+     "offset": 0,
+     "consigne": "Mi-course : vérifie l'allure, pas la vitesse du chien."
+    },
+    {
+     "to_km": 5,
+     "offset": 0,
+     "consigne": "Zone où l'on ralentit sans s'en rendre compte : reste sur ta cible."
+    },
+    {
+     "to_km": 6,
+     "offset": -3,
+     "consigne": "Si les sensations sont bonnes, accélère légèrement."
+    },
+    {
+     "to_km": 7,
+     "offset": -3,
+     "consigne": "Encourage le chien à la voix : c'est souvent là qu'il fatigue aussi."
+    },
+    {
+     "to_km": 7.73,
+     "offset": -10,
+     "consigne": "Tout ce qui reste."
+    }
+   ],
+   "warmup": [
+    "15 min de footing progressif jusqu'à 75 % VMA, sans le chien ou avec le chien en laisse courte.",
+    "3 lignes droites de 80 m en accélération progressive.",
+    "3 min de pause, puis direction la zone de départ.",
+    "Le chien s'échauffe aussi : 5 à 10 min de marche et de trot avant le départ."
+   ],
+   "fuel": [
+    {
+     "when": "Veille",
+     "what": "Repas habituel, un peu plus de féculents, rien de nouveau ni de très fibreux.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "3 h avant",
+     "what": "Repas de course : riz, pâtes ou pain, peu de fibres et de graisses.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "2 h avant",
+     "what": "Eau, par petites gorgées.",
+     "per_kg": 6,
+     "unit": "ml"
+    },
+    {
+     "when": "45 min avant",
+     "what": "Caféine, seulement si tu en as l'habitude à l'entraînement.",
+     "per_kg": 3,
+     "unit": "mg"
+    },
+    {
+     "when": "20 min avant",
+     "what": "Quelques gorgées d'eau, puis plus rien.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "150 à 250 ml"
+    },
+    {
+     "when": "Pendant",
+     "what": "Rien à manger ni à boire : la course dure environ 35 min.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "Dans les 30 min après",
+     "what": "Glucides et protéines : par exemple 2 bananes et un skyr, ou une boisson de récupération.",
+     "per_kg": 1,
+     "unit": "g de glucides, avec 20 g de protéines"
+    }
+   ],
+   "dog": [
+    "Repas principal du chien la veille au soir, rien de lourd le matin de la course.",
+    "De l'eau à disposition avant et juste après l'arrivée, par petites quantités.",
+    "Vérifie harnais, ligne et ceinture la veille, sans rien de neuf le jour J."
+   ],
+   "week": [
+    "Dernière semaine au ski : évite les grosses journées pendant les 3 derniers jours.",
+    "Altitude et froid déshydratent : bois plus que d'habitude pendant le séjour.",
+    "Activation du lundi 18/01 (4 × 300 m) à sauter si tu es déjà parti."
+   ],
+   "place": "Ligugé (86)",
+   "priority": "A",
+   "lat": 46.52,
+   "lon": 0.332
+  },
+  {
+   "id": "charmand",
+   "name": "Trail du Bois Charmand",
+   "date": "2027-02-07",
+   "discipline": "Trail",
+   "distance_km": 20,
+   "terrain": "Trail de 20 km en Charente-Maritime, peu de dénivelé. Course B dans le bloc Oléron : sortie longue rapide, pas une course à fond.",
+   "place": "Archingeay (17)",
+   "priority": "B",
+   "goal_fast_sec": 295,
+   "goal_slow_sec": 320,
+   "splits": [
+    {
+     "to_km": 5,
+     "offset": 8,
+     "consigne": "Départ en dedans : laisse partir le peloton, les chemins se resserrent vite."
+    },
+    {
+     "to_km": 10,
+     "offset": 0,
+     "consigne": "Allure cible, à l'aise. Prends ton premier gel vers le km 8."
+    },
+    {
+     "to_km": 15,
+     "offset": 0,
+     "consigne": "Reste régulier dans les passages techniques, relance en douceur après les virages."
+    },
+    {
+     "to_km": 20,
+     "offset": -6,
+     "consigne": "Si tout va bien, accélère un peu sur les 5 derniers km, sans te mettre dans le rouge : Oléron reste l'objectif."
+    }
+   ],
+   "warmup": [
+    "10 min de footing très facile, puis 3 lignes droites.",
+    "Course B : pas besoin d'un échauffement de course courte, les 2 premiers km servent d'échauffement."
+   ],
+   "fuel": [
+    {
+     "when": "3 h avant",
+     "what": "Petit-déjeuner de course testé à l'entraînement.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "2 h avant",
+     "what": "Eau, par petites gorgées.",
+     "per_kg": 6,
+     "unit": "ml"
+    },
+    {
+     "when": "Pendant",
+     "what": "Un gel ou une compote vers le km 8 et vers le km 14, avec de l'eau.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "2 gels"
+    },
+    {
+     "when": "Dans les 30 min après",
+     "what": "Glucides et protéines : 2 bananes et un skyr, par exemple.",
+     "per_kg": 1,
+     "unit": "g de glucides, avec 20 g de protéines"
+    }
+   ],
+   "week": [
+    "Course B dans le bloc Oléron : pas d'affûtage, seulement la séance de qualité du jeudi allégée.",
+    "Teste ton matériel et ta nutrition d'ultra (sac, flasques, gels)."
+   ],
+   "lat": 45.932,
+   "lon": -0.7
+  },
+  {
+   "id": "aigrefeuille10",
+   "name": "10 km d'Aigrefeuille",
+   "date": "2027-02-28",
+   "discipline": "Course sur route",
+   "distance_km": 10,
+   "terrain": "10 km sur route, à domicile. Record personnel 41:50 (2025), objectif moins de 40 min.",
+   "place": "Aigrefeuille-d'Aunis (17)",
+   "priority": "B",
+   "goal_fast_sec": 235,
+   "goal_slow_sec": 240,
+   "splits": [
+    {
+     "to_km": 1,
+     "offset": 3,
+     "consigne": "Ne pars pas trop vite : 3 s de plus que la cible sur le premier km, c'est gagné pour la suite."
+    },
+    {
+     "to_km": 5,
+     "offset": 0,
+     "consigne": "Allure cible. Cale-toi dans un groupe qui court à ton rythme."
+    },
+    {
+     "to_km": 8,
+     "offset": 0,
+     "consigne": "Le passage difficile : reste sur l'allure, pas sur les sensations."
+    },
+    {
+     "to_km": 9,
+     "offset": -2,
+     "consigne": "Commence à remonter les coureurs devant toi."
+    },
+    {
+     "to_km": 10,
+     "offset": -6,
+     "consigne": "Tout ce qui reste."
+    }
+   ],
+   "warmup": [
+    "15 min de footing progressif jusqu'à 75 % VMA.",
+    "5 min de gammes, puis 3 lignes droites de 80 m en accélération.",
+    "Dernière ligne droite 5 min avant le départ."
+   ],
+   "fuel": [
+    {
+     "when": "3 h avant",
+     "what": "Repas de course : riz, pâtes ou pain, peu de fibres et de graisses.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "2 h avant",
+     "what": "Eau, par petites gorgées.",
+     "per_kg": 6,
+     "unit": "ml"
+    },
+    {
+     "when": "45 min avant",
+     "what": "Caféine, seulement si tu en as l'habitude à l'entraînement.",
+     "per_kg": 3,
+     "unit": "mg"
+    },
+    {
+     "when": "Pendant",
+     "what": "Rien à manger : la course dure environ 40 min. Quelques gorgées au ravitaillement si besoin.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "Dans les 30 min après",
+     "what": "Glucides et protéines : 2 bananes et un skyr, par exemple.",
+     "per_kg": 1,
+     "unit": "g de glucides, avec 20 g de protéines"
+    }
+   ],
+   "week": [
+    "Tombe au milieu du bloc Oléron : le volume reste prioritaire, mini-affûtage de 3 jours seulement.",
+    "Pas de sortie longue la veille ; la sortie longue de la semaine passe au mercredi ou au samedi d'avant.",
+    "Le chrono dépendra de la reprise : si tes séances de février ne passent pas sous 4:00/km au seuil, vise plutôt 41 min."
+   ],
+   "lat": 46.116,
+   "lon": -0.934
+  },
+  {
+   "id": "semi_lr",
+   "name": "Semi de La Rochelle",
+   "date": "2027-03-14",
+   "discipline": "Course sur route",
+   "distance_km": 21.1,
+   "terrain": "Semi-marathon sur route, plat. Trois semaines avant Oléron : dernière grosse séance d'allure.",
+   "place": "La Rochelle (17)",
+   "priority": "B",
+   "goal_fast_sec": 265,
+   "goal_slow_sec": 275,
+   "splits": [
+    {
+     "to_km": 5,
+     "offset": 3,
+     "consigne": "Départ contrôlé dans la foule, ne zigzague pas."
+    },
+    {
+     "to_km": 10,
+     "offset": 0,
+     "consigne": "Allure cible. Premier gel au km 8."
+    },
+    {
+     "to_km": 15,
+     "offset": 0,
+     "consigne": "Reste régulier, abrite-toi du vent sur le front de mer. Deuxième gel au km 15."
+    },
+    {
+     "to_km": 20,
+     "offset": -2,
+     "consigne": "Si les jambes répondent, légère accélération."
+    },
+    {
+     "to_km": 21.1,
+     "offset": -6,
+     "consigne": "Tout ce qui reste."
+    }
+   ],
+   "warmup": [
+    "12 min de footing progressif.",
+    "3 lignes droites de 80 m.",
+    "Départ dans le sas qui correspond à 1h35."
+   ],
+   "fuel": [
+    {
+     "when": "Veille",
+     "what": "Repas habituel, un peu plus de féculents.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "3 h avant",
+     "what": "Repas de course testé à l'entraînement.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "2 h avant",
+     "what": "Eau, par petites gorgées.",
+     "per_kg": 6,
+     "unit": "ml"
+    },
+    {
+     "when": "Pendant",
+     "what": "Un gel au km 8 et un au km 15, avec de l'eau aux ravitaillements.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "2 gels"
+    },
+    {
+     "when": "Dans les 30 min après",
+     "what": "Glucides et protéines.",
+     "per_kg": 1,
+     "unit": "g de glucides, avec 20 g de protéines"
+    }
+   ],
+   "week": [
+    "Course B à J-20 d'Oléron : mini-affûtage de 3 jours, puis retour au volume.",
+    "Ne cours pas plus vite que l'objectif : le but est de valider l'allure et la nutrition, pas de se griller avant l'ultra."
+   ],
+   "lat": 46.16,
+   "lon": -1.151
+  },
+  {
+   "id": "oleron",
+   "name": "Ultra trail de l'île d'Oléron",
+   "date": "2027-04-03",
+   "discipline": "Trail",
+   "distance_km": 100,
+   "terrain": "100 km et 140 m de D+, sous réserve du dossard (liste d'attente)",
+   "place": "Île d'Oléron (17)",
+   "priority": "A",
+   "goal_fast_sec": 450,
+   "goal_slow_sec": 486,
+   "splits": [
+    {
+     "to_km": 10,
+     "offset": -20,
+     "consigne": "Tu auras l'impression d'aller trop lentement : c'est voulu. Mange dès la 40e minute."
+    },
+    {
+     "to_km": 20,
+     "offset": -20,
+     "consigne": "Prends le rythme de ravitaillement : quelque chose toutes les 30 à 40 min."
+    },
+    {
+     "to_km": 30,
+     "offset": -15,
+     "consigne": "Bois à chaque ravitaillement, même sans soif."
+    },
+    {
+     "to_km": 40,
+     "offset": -10,
+     "consigne": "Introduis le salé à partir de la 3e heure."
+    },
+    {
+     "to_km": 50,
+     "offset": -5,
+     "consigne": "Mi-course : fais le point au ravitaillement (pieds, frottements, estomac)."
+    },
+    {
+     "to_km": 60,
+     "offset": 0,
+     "consigne": "La course commence vraiment : reste patient."
+    },
+    {
+     "to_km": 70,
+     "offset": 10,
+     "consigne": "Alterne course et marche rapide si l'allure dérive, plutôt que de t'arrêter."
+    },
+    {
+     "to_km": 80,
+     "offset": 15,
+     "consigne": "Continue de manger même si l'appétit baisse : boisson sucrée, compote."
+    },
+    {
+     "to_km": 90,
+     "offset": 20,
+     "consigne": "Découpe en petits objectifs d'un ravitaillement à l'autre."
+    },
+    {
+     "to_km": 100,
+     "offset": 25,
+     "consigne": "Tout ce qui reste."
+    }
+   ],
+   "warmup": [
+    "Pas d'échauffement : les 20 premières minutes servent d'échauffement, très en dessous de l'allure moyenne.",
+    "Prépare le matériel la veille : lampe et piles si départ ou arrivée de nuit, vêtement chaud, anti-frottements."
+   ],
+   "fuel": [
+    {
+     "when": "Veille",
+     "what": "Repas riche en féculents, rien de nouveau, bien s'hydrater.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "3 h avant",
+     "what": "Petit-déjeuner de course testé à l'entraînement.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "Pendant, chaque heure",
+     "what": "Glucides : barres, compotes, gels, boisson sucrée. Quelque chose toutes les 30 à 40 min.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "50 à 60 g"
+    },
+    {
+     "when": "Pendant, chaque heure",
+     "what": "Boisson selon la météo.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "500 à 750 ml"
+    },
+    {
+     "when": "À partir de la 3e heure",
+     "what": "Salé : bouillon, crackers, pommes de terre salées, ou capsules de sel.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "Sur toute la course",
+     "what": "Total de glucides pour 13 h, à répartir entre ton sac et les ravitaillements.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "environ 700 g"
+    },
+    {
+     "when": "Après l'arrivée",
+     "what": "Boire, manger salé et sucré dès que l'estomac l'accepte, puis un vrai repas.",
+     "per_kg": null,
+     "unit": ""
+    }
+   ],
+   "dog": [],
+   "week": [
+    "Course A : affûtage sur les 2 dernières semaines.",
+    "Aucun aliment ni matériel nouveau le jour J : tout doit avoir été testé sur les sorties longues.",
+    "Si le dossard ne se libère pas, la préparation bascule sur ta course du 17 avril."
+   ],
+   "lat": 45.944,
+   "lon": -1.306
+  },
+  {
+   "id": "mazuc",
+   "name": "Trail du Mazuc",
+   "date": "2027-04-17",
+   "discipline": "Trail",
+   "distance_km": 75,
+   "terrain": "75 km et 2 200 m de D+ sur l'Aubrac, de Laguiole à Saint-Geniez-d'Olt. Course de repli si tu n'as pas de dossard à Oléron. Objectif : finir, dans les barrières horaires.",
+   "place": "Laguiole (12)",
+   "priority": "A",
+   "goal_fast_sec": 528,
+   "goal_slow_sec": 576,
+   "splits": [
+    {
+     "to_km": 22,
+     "offset": -30,
+     "consigne": "Plateau de l'Aubrac : marche dans toutes les montées, même courtes. Mange dès la 40e minute. Point d'eau au Buron des Enguilhems (km 22)."
+    },
+    {
+     "to_km": 31,
+     "offset": -10,
+     "consigne": "Saint-Chély-d'Aubrac (km 31) : ravitaillement solide et liquide, barrière à 15h15. Remplis tes flasques, ne t'assieds pas plus de 5 min."
+    },
+    {
+     "to_km": 45,
+     "offset": 0,
+     "consigne": "Jusqu'au Buron des Bouals (km 45), ravitaillement complet : mange salé, change de chaussettes si besoin."
+    },
+    {
+     "to_km": 63,
+     "offset": 20,
+     "consigne": "La partie la plus dure : alterne course et marche rapide. Point d'eau naturel à la chapelle d'Aurelle (km 63)."
+    },
+    {
+     "to_km": 75,
+     "offset": 35,
+     "consigne": "Descente vers Saint-Geniez-d'Olt : garde des quadriceps pour la fin, petits pas dans les descentes."
+    }
+   ],
+   "warmup": [
+    "Pas d'échauffement : les 30 premières minutes servent d'échauffement, en marchant dans les montées.",
+    "Prépare la veille : frontale et piles de rechange, veste imperméable, couche chaude, gants, anti-frottements, gobelet."
+   ],
+   "fuel": [
+    {
+     "when": "Veille",
+     "what": "Repas riche en féculents, rien de nouveau, bien s'hydrater.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "3 h avant",
+     "what": "Petit-déjeuner de course testé à l'entraînement.",
+     "per_kg": 2,
+     "unit": "g de glucides"
+    },
+    {
+     "when": "Pendant, chaque heure",
+     "what": "Glucides : barres, compotes, gels, boisson sucrée. Quelque chose toutes les 30 à 40 min.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "50 à 70 g"
+    },
+    {
+     "when": "Pendant, chaque heure",
+     "what": "Boisson selon la météo ; il peut faire froid et venteux sur l'Aubrac.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "500 à 750 ml"
+    },
+    {
+     "when": "À partir de la 3e heure",
+     "what": "Salé : bouillon, fromage, pommes de terre salées, ou capsules de sel.",
+     "per_kg": null,
+     "unit": ""
+    },
+    {
+     "when": "Sur toute la course",
+     "what": "Total de glucides pour environ 11 h 30, entre ton sac et les ravitaillements.",
+     "per_kg": null,
+     "unit": "",
+     "fixed": "environ 650 g"
+    },
+    {
+     "when": "Après l'arrivée",
+     "what": "Boire, manger salé et sucré dès que l'estomac l'accepte, puis un vrai repas.",
+     "per_kg": null,
+     "unit": ""
+    }
+   ],
+   "week": [
+    "Course A : affûtage sur les 2 dernières semaines si Oléron ne se fait pas.",
+    "Si tu cours Oléron le 03/04, le Mazuc 14 jours après est déconseillé : seulement en balade, ou pas du tout.",
+    "Repère l'heure de départ : les barrières (Saint-Chély 15h15, Bouals 21h00) imposent un rythme plus rapide que « finir tranquille »."
+   ],
+   "lat": 44.684,
+   "lon": 2.847
+  }
+ ],
+ "note": "Reprise : footing dimanche 25 min, FC sous 140. Feu vert du chirurgien le 24/11."
+}
