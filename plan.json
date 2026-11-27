@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-11-27 07:50",
+ "version": 4,
+ "updated": "2026-11-27 19:45",
  "sessions": [
   {
    "date": "2026-11-25",
@@ -954,8 +954,8 @@
   {
    "date": "2026-11-27",
    "week": 1,
-   "title": "Full Body 2",
-   "detail": "Rowing barre 3 × 10 à 35 kg · Presse 3 × 12 à 120 kg (100 kg si les cuisses tirent, cani le soir) · Chest press 3 × 12 à 35 kg · Curl EZ 3 × 12 à 15 kg · Mollets 3 × 15 à 80 kg · Planche 3 × 30 s"
+   "title": "Fessiers",
+   "detail": "Hip thrust 3 × 12 à 32,5 kg · Soulevé de terre 3 × 10 à 45 kg · Fente bulgare 3 × 12 à 8 kg par main · Abduction 3 × 15 à 30 kg · Kickback poulie 3 × 12 à 5 kg · Stepper 10 min facile"
   },
   {
    "date": "2026-11-28",
@@ -964,5 +964,5 @@
    "detail": "Développé épaules haltères 3 × 10 à 14 kg · Hip thrust 3 × 12 à 32,7 kg · Shrug 3 × 12 à 14 kg · Leg extension 3 × 12 à 25 kg · Écarté poulie 3 × 15 à 7 kg · Face pull 3 × 15 à 15,8 kg"
   }
  ],
- "note": "Aujourd'hui : Full Body 2 ce midi, cani-cross 3 × 3 min ce soir."
+ "note": "Ce soir : séance fessiers à charges de reprise."
 }
