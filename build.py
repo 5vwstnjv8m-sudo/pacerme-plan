@@ -20,6 +20,10 @@ for r in races:
 path = os.path.join(here, "plan.json")
 old = json.load(open(path)) if os.path.exists(path) else {}
 body = {"sessions": sessions, "races": out_races}
+# Séances de musculation, tenues à jour par Claude dans muscu.json (Antony dit quand il y va et quel programme).
+mpath = os.path.join(here, "muscu.json")
+if os.path.exists(mpath):
+    body["strength"] = json.load(open(mpath))
 if note: body["note"] = note
 same = all(old.get(k) == v for k, v in body.items()) and old.get("note") == body.get("note")
 if same:

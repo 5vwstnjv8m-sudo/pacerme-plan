@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-11-26 20:49",
+ "version": 3,
+ "updated": "2026-11-27 07:50",
  "sessions": [
   {
    "date": "2026-11-25",
@@ -950,5 +950,19 @@
    "lon": 2.847
   }
  ],
- "note": "Reprise : footing dimanche 25 min, FC sous 140. Feu vert du chirurgien le 24/11."
+ "strength": [
+  {
+   "date": "2026-11-27",
+   "week": 1,
+   "title": "Full Body 2",
+   "detail": "Rowing barre 3 × 10 à 35 kg · Presse 3 × 12 à 120 kg (100 kg si les cuisses tirent, cani le soir) · Chest press 3 × 12 à 35 kg · Curl EZ 3 × 12 à 15 kg · Mollets 3 × 15 à 80 kg · Planche 3 × 30 s"
+  },
+  {
+   "date": "2026-11-28",
+   "week": 1,
+   "title": "Full Body 3",
+   "detail": "Développé épaules haltères 3 × 10 à 14 kg · Hip thrust 3 × 12 à 32,7 kg · Shrug 3 × 12 à 14 kg · Leg extension 3 × 12 à 25 kg · Écarté poulie 3 × 15 à 7 kg · Face pull 3 × 15 à 15,8 kg"
+  }
+ ],
+ "note": "Aujourd'hui : Full Body 2 ce midi, cani-cross 3 × 3 min ce soir."
 }
