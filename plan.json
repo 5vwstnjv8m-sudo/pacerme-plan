@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated": "2026-11-28 09:16",
+ "version": 7,
+ "updated": "2026-11-28 09:28",
  "sessions": [
   {
    "date": "2026-11-25",
@@ -20,10 +20,10 @@
   {
    "date": "2026-11-29",
    "week": 1,
-   "kind": "ef",
-   "title": "Cani : footing de reprise 25 min, FC sous 140",
-   "detail": "Footing de 25 min avec le chien, sans traction : FC entre 120 et 140 bpm, marcher 1 min si la FC dépasse 140. Arrêt si gêne au niveau de la plaque. Muscu dos-biceps le matin.",
-   "note": "28/11 : cani l'après-midi à la place du footing seul ; forme basse ce matin (VFC 33 ms pour 40 de moyenne, FC repos 55 pour 50) et traction intense le 27/11 (FC moy. 159, max 203), donc pas de traction."
+   "kind": "traction",
+   "title": "Cani-cross : 3 × 3 min de traction",
+   "detail": "Échauffement 15 min de footing avec le chien, FC sous 140 (test de reprise avant la piste de lundi) → 3 × 3 min de traction, récup 3 min en marche ou trot → 10 min de retour au calme. Muscu dos-biceps le matin.",
+   "note": "28/11 : traction demandée par Antony pour préparer le chien à La Montendraise du 06/12. 3 × 3 min seulement, récupérations longues (3 min) : forme basse le 28/11 (36/100) et 4 × 3 min intenses le 27/11 (FC max 203). Ne pas finir à fond."
   },
   {
    "date": "2026-11-30",
@@ -964,5 +964,5 @@
    "detail": "Tirage poitrine 3 × 10 à 47,3 kg · Rowing assis prise V 3 × 10 à 40,5 kg · Face pull 3 × 12 à 15,8 kg · Curl marteau 3 × 10 à 18 kg · Curl poulie 3 × 10 à 15,8 kg · Crunch machine léger 2 × 12 à 25 kg"
   }
  ],
- "note": "Repos aujourd'hui. Demain : dos-biceps le matin, footing avec le chien l'après-midi."
+ "note": "Repos aujourd'hui. Demain : dos-biceps le matin, traction 3 × 3 min l'après-midi."
 }
