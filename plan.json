@@ -1,6 +1,6 @@
 {
- "version": 7,
- "updated": "2026-11-28 09:28",
+ "version": 8,
+ "updated": "2026-11-28 13:12",
  "sessions": [
   {
    "date": "2026-11-25",
@@ -22,7 +22,7 @@
    "week": 1,
    "kind": "traction",
    "title": "Cani-cross : 3 × 3 min de traction",
-   "detail": "Échauffement 15 min de footing avec le chien, FC sous 140 (test de reprise avant la piste de lundi) → 3 × 3 min de traction, récup 3 min en marche ou trot → 10 min de retour au calme. Muscu dos-biceps le matin.",
+   "detail": "Échauffement 15 min de footing avec le chien, FC sous 140 (test de reprise avant la piste de lundi) → 3 × 3 min de traction, récup 3 min en marche ou trot → 10 min de retour au calme. Muscu dos-biceps le matin. Le soir, footing très tranquille possible : 20 min maximum, FC sous 135.",
    "note": "28/11 : traction demandée par Antony pour préparer le chien à La Montendraise du 06/12. 3 × 3 min seulement, récupérations longues (3 min) : forme basse le 28/11 (36/100) et 4 × 3 min intenses le 27/11 (FC max 203). Ne pas finir à fond."
   },
   {
@@ -51,9 +51,10 @@
   {
    "date": "2026-12-04",
    "week": 2,
-   "kind": "traction",
-   "title": "Cani-cross : 4 × 4 min de traction",
-   "detail": "4 × 4 min de traction avec le chien + 15 min de vélo libre (séance gérée par Antony)"
+   "kind": "ef",
+   "title": "Footing facile 30 min avec le chien",
+   "detail": "30 min très faciles avec le chien, sans traction (libre ou attelé sans tirer) : FC entre 120 et 140 bpm. Le chien arrive frais pour dimanche.",
+   "note": "28/11 : une seule traction dans la semaine (mercredi) avant La Montendraise du 06/12, choix d'Antony."
   },
   {
    "date": "2026-12-06",
