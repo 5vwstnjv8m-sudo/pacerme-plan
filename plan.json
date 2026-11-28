@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updated": "2026-11-28 08:31",
+ "version": 6,
+ "updated": "2026-11-28 09:16",
  "sessions": [
   {
    "date": "2026-11-25",
@@ -21,9 +21,9 @@
    "date": "2026-11-29",
    "week": 1,
    "kind": "ef",
-   "title": "Footing de reprise 25 min, FC sous 140",
-   "detail": "25 min sur le plat, au cardio : FC entre 120 et 140 bpm (zone 2), même si l'allure tombe vers 6:15-6:30/km. Si la FC dépasse 140, marche 1 min. Arrêt si gêne au niveau de la plaque.",
-   "note": "25/11 : feu vert du chirurgien ; trot du 25/11 à 146 bpm de moyenne, donc footing piloté au cardio"
+   "title": "Cani : footing de reprise 25 min, FC sous 140",
+   "detail": "Footing de 25 min avec le chien, sans traction : FC entre 120 et 140 bpm, marcher 1 min si la FC dépasse 140. Arrêt si gêne au niveau de la plaque. Muscu dos-biceps le matin.",
+   "note": "28/11 : cani l'après-midi à la place du footing seul ; forme basse ce matin (VFC 33 ms pour 40 de moyenne, FC repos 55 pour 50) et traction intense le 27/11 (FC moy. 159, max 203), donc pas de traction."
   },
   {
    "date": "2026-11-30",
@@ -958,11 +958,11 @@
    "detail": "Hip thrust 3 × 12 à 32,5 kg · Soulevé de terre 3 × 10 à 45 kg · Fente bulgare 3 × 12 à 8 kg par main · Abduction 3 × 15 à 30 kg · Kickback poulie 3 × 12 à 5 kg · Stepper 10 min facile"
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "week": 1,
-   "title": "Full Body 3",
-   "detail": "Développé épaules haltères 3 × 10 à 14 kg · Hip thrust 3 × 12 à 32,7 kg · Shrug 3 × 12 à 14 kg · Leg extension 3 × 12 à 25 kg · Écarté poulie 3 × 15 à 7 kg · Face pull 3 × 15 à 15,8 kg"
+   "title": "Dos - Biceps",
+   "detail": "Tirage poitrine 3 × 10 à 47,3 kg · Rowing assis prise V 3 × 10 à 40,5 kg · Face pull 3 × 12 à 15,8 kg · Curl marteau 3 × 10 à 18 kg · Curl poulie 3 × 10 à 15,8 kg · Crunch machine léger 2 × 12 à 25 kg"
   }
  ],
- "note": "Repos samedi. Demain footing 25 min au cardio, FC 120-140."
+ "note": "Repos aujourd'hui. Demain : dos-biceps le matin, footing avec le chien l'après-midi."
 }
